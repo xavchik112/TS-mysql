@@ -1,0 +1,75 @@
+{
+  "recipes": [
+    {
+      "id": "recipe-1",
+      "title": "Сырники",
+      "category": "Завтрак",
+      "servings": 2,
+      "cookingTime": 20,
+      "ingredients": ["творог", "яйцо", "мука", "сахар"],
+      "instructions": "Смешать ингредиенты, сформировать сырники и обжарить до золотистой корочки.",
+      "favorite": true,
+      "imageUrl": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600"
+    },
+    {
+      "id": "recipe-2",
+      "title": "Овощной суп",
+      "category": "Обед",
+      "servings": 4,
+      "cookingTime": 35,
+      "ingredients": ["картофель", "морковь", "лук", "вода"],
+      "instructions": "Нарезать овощи и варить до готовности.",
+      "favorite": false
+    },
+    {
+      "id": "recipe-3",
+      "title": "Яблочный десерт",
+      "category": "Десерт",
+      "servings": 3,
+      "cookingTime": 25,
+      "ingredients": ["яблоки", "корица", "мёд"],
+      "instructions": "Нарезать яблоки, добавить корицу и запечь 20 минут при 180 °C.",
+      "favorite": false
+    },
+    {
+      "id": "recipe-4",
+      "title": "Паста с томатами",
+      "category": "Ужин",
+      "servings": 2,
+      "cookingTime": 25,
+      "ingredients": ["спагетти", "томаты", "чеснок", "базилик", "оливковое масло"],
+      "instructions": "Отварить пасту, обжарить чеснок с томатами и смешать с базиликом.",
+      "favorite": true
+    },
+    {
+      "id": "recipe-5",
+      "title": "Овсяная каша с бананом",
+      "category": "Завтрак",
+      "servings": 1,
+      "cookingTime": 10,
+      "ingredients": ["овсяные хлопья", "молоко", "банан", "мёд"],
+      "instructions": "Сварить хлопья в молоке, добавить банан и мёд.",
+      "favorite": false
+    },
+    {
+      "id": "recipe-6",
+      "title": "Куриный суп с лапшой",
+      "category": "Обед",
+      "servings": 4,
+      "cookingTime": 45,
+      "ingredients": ["курица", "лапша", "морковь", "лук", "зелень"],
+      "instructions": "Сварить бульон, добавить овощи и лапшу, довести до готовности.",
+      "favorite": false
+    },
+    {
+      "id": "recipe-7",
+      "title": "Шоколадный брауни",
+      "category": "Десерт",
+      "servings": 6,
+      "cookingTime": 40,
+      "ingredients": ["шоколад", "масло", "яйца", "сахар", "мука"],
+      "instructions": "Растопить шоколад с маслом, смешать с яйцами и мукой и запечь 25 минут.",
+      "favorite": true
+    }
+  ]
+}
